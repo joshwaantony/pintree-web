@@ -1,0 +1,103 @@
+// "use client";
+// import React from "react";
+
+// export default function Section3() {
+//   const items = [
+//     {
+//       title: "Your Privacy Matters",
+//       text: "Report privacy concerns or data issues —  our team ensures your safety and trust.",
+//       bg: "bg-[#C6F4F0]",
+//     },
+//     {
+//       title: "Found a Problem?",
+//       text: "Tell us what’s wrong — we’ll fix it quickly  and keep your experience smooth.",
+//       bg: "bg-[#DCF4C6]",
+//     },
+//     {
+//       title: "Quick Answers, Anytime",
+//       text: "Explore common questions and get  instant help for your Pintree experience.",
+//       bg: "bg-[#D5C6F4]",
+//     },
+//     {
+//       title: "Press & Media Resources",
+//       text: "Access brand assets, logos, and official  media information for your stories.",
+//       bg: "bg-[#FED2E4]",
+//     },
+//   ];
+
+//   return (
+//     <section className="grid grid-cols-1 md:grid-cols-2">
+//       {items.map((item, index) => (
+//         <div
+//           key={index}
+//           className={`${item.bg} flex flex-col justify-center items-start ps-[312px] h-[960px] md:h-[464px] pe-[299px]`}
+//         >
+//           <h3 className="text-[32px] font-aeonik-medium leading-[120%] text-[#0C0C0C]  mt-[137px] ">
+//             {item.title}
+//           </h3>
+//           <p className="mt-[8px] text-[20px] font-aeonik-regular leading-[140%] text-[#1A1A1A]">
+//             {item.text}
+//           </p>
+//           <button className=" mt-[24px] border border-[#1A1A1A] text-[#1A1A1A] w-[192px] h-[76px] rounded-[4px] mb-[136px]">
+//             Get in Touch
+//           </button>
+//         </div>
+//       ))}
+//     </section>
+//   );
+// }
+
+
+
+"use client";
+import React from "react";
+
+export default function Section3() {
+  const items = [
+    {
+      title: "Your Privacy Matters",
+      text: "Report privacy concerns or data issues — our team ensures your safety and trust.",
+      bg: "bg-[#C6F4F0]",
+    },
+    {
+      title: "Found a Problem?",
+      text: "Tell us what’s wrong — we’ll fix it quickly and keep your experience smooth.",
+      bg: "bg-[#DCF4C6]",
+    },
+    {
+      title: "Quick Answers, Anytime",
+      text: "Explore common questions and get instant help for your Pintree experience.",
+      bg: "bg-[#D5C6F4]",
+    },
+    {
+      title: "Press & Media Resources",
+      text: "Access brand assets, logos, and official media information for your stories.",
+      bg: "bg-[#FED2E4]",
+    },
+  ];
+
+  return (
+    <section className="grid grid-cols-1 md:grid-cols-2">
+      {items.map((item, index) => (
+        <div
+          key={index}
+
+          className={`${item.bg} flex flex-col justify-start items-start  md:px-[312px] py-16 md:py-24 min-h-[420px]`}
+        >
+          <h3 className="text-[28px] md:text-[32px] font-aeonik-medium leading-[1.15] text-[#0C0C0C]  mb-3">
+            {item.title}
+          </h3>
+
+          <p className="text-[16px] md:text-[18px] font-aeonik-regular leading-[1.5] text-[#1A1A1A] max-w-lg">
+            {item.text}
+          </p>
+
+   
+          <button className="mt-6 border border-[#1A1A1A] text-[#1A1A1A] w-[180px] h-[48px] rounded-[6px] flex items-center justify-center text-[20px] font-aeonik-regular">
+            Get in Touch
+          </button>
+        </div>
+      ))}
+    </section>
+  );
+}
